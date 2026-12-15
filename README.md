@@ -21,7 +21,7 @@ Built with the Python standard library only (pytest for tests).
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/password-strength-analyzer.git
+git clone https://github.com/Hritik200399100/password-strength-analyzer.git
 cd password-strength-analyzer
 pip install -r requirements.txt   # only needed for running tests
 ```
